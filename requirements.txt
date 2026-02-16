@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+google-generativeai
+langchain
+langchain-google-genai
+python-dotenv
+langchain-core
